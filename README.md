@@ -1,38 +1,106 @@
+<h1 align="center">Hi, I'm Ramiel 👋</h1>
+
 <p align="center">
-  <img src="https://github.com/BT-Ramiel/BT-Ramiel/blob/main/banner_gif.gif" />
+  <strong>Mid-Level Software Developer · Programmer Analyst · Systems Engineer</strong><br>
+  📍 Nicaragua 🇳🇮
 </p>
 
-<h1 align="center">Welcome to my profile</h1>
+<p align="center">
+  <a href="mailto:davila.bojorquez@gmail.com">
+    <img src="https://img.shields.io/badge/Email-davila.bojorquez%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wakatime.com/@4bb0deb4-db0f-4251-8122-35d4ca02dca0">
+    <img src="https://wakatime.com/badge/user/4bb0deb4-db0f-4251-8122-35d4ca02dca0.svg" alt="WakaTime" />
+  </a>
+</p>
 
-## About me
+---
 
-I am a 24 years old graduated system engineer residing in Nicaragua, Central America. I am currently working with web development technologies applying SOLID principles in most cases and looking forward to become a top tier software engineer. I consider myself a fullstack developer although I would say most of my hard skills are into frontend development :wink:.
+## About Me
 
-## Tools used
+I'm a mid-level software developer and graduated Systems Engineer based in Nicaragua, currently working as a **Programmer Analyst** at a regional bank.
 
-| | | | |
-|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
-|<a href="https://code.visualstudio.com/" title="Visual Studio Code"><img width="100px" src="https://cdn.icon-icons.com/icons2/2107/PNG/512/file_type_vscode_icon_130084.png" /></a>| <a href="https://ubuntu.com/wsl" title="WSL Ubuntu"><img width="100px" src="https://seeklogo.com/images/U/ubuntu-logo-8FDEC6A07B-seeklogo.com.png" /></a>| <a href="https://www.jetbrains.com/webstorm/" title="WebStorm"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/WebStorm_Icon.svg/1200px-WebStorm_Icon.svg.png" /></a>| <a href="https://retool.com/" title="Retool"><img width="100px" src="https://pageflows.com/media/logos/retool.jpg" /></a>|
-|<a href="https://graphql.org/" title="GraphQL"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/GraphQL_Logo.svg/2048px-GraphQL_Logo.svg.png" /></a>|<a href="https://www.postgresql.org/" title="PostgreSQL"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/1200px-Postgresql_elephant.svg.png" /></a>|<a href="https://tailwindcss.com/" title="Tailwindcss"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/2048px-Tailwind_CSS_Logo.svg.png" /></a>|<a href="https://nodejs.org/en/" title="Node.js"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1280px-Node.js_logo.svg.png" /></a>|
-|<a href="https://en.reactjs.org/" title="Reactjs"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png" /></a>|<a href="https://nextjs.org/" title="Next.js"><img width="100px" src="https://ui-lib.com/blog/wp-content/uploads/2021/12/nextjs-boilerplate-logo.png" /></a>|<a href="https://typeorm.io/" title="TypeORM"><img width="100px" src="https://avatars.githubusercontent.com/u/20165699?s=200&v=4" /></a>|<a href="https://sass-lang.com/" title="Sass"><img width="100px" src="https://sass-lang.com/assets/img/styleguide/seal-color-aef0354c.png" /></a>|
+My goal is simple: keep building software that is genuinely useful to people across whatever sector I'm working in, while continuously learning and exploring innovative ideas that create real value.
 
-## Languages used
+**Areas of interest:**
+Backend & Frontend Development · Microservices · Software Architecture · Cloud Computing · Team Organization · AI & its future in software development
 
-| | | | |
-|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
-|<a href="https://www.typescriptlang.org/" title="TypeScript"><img width="100px" src="https://andygeek.com/media/ts.png" /></a>| <a href="https://developer.mozilla.org/en/docs/Web/JavaScript" title="JavaScript"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" /></a>| <img title="C language" width="100px" src="https://brandslogos.com/wp-content/uploads/thumbs/c-logo-vector-1.svg" />| <a href="https://www.java.com/es/" title="Java"><img width="100px" src="https://www.makingdifferent.com/wp-content/uploads/2015/10/java-logo.png" /></a>|
-|<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1024px-CSS3_logo_and_wordmark.svg.png" /></a>|<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img width="100px" src="https://victorvace.github.io/portfolio/res/html5.svg" /></a>| <a href="https://www.python.org/" title="Python"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1869px-Python-logo-notext.svg.png" /></a>|
+---
 
-## My stats
+## Experience
 
-### WakaTime stats 
+### Programmer Analyst (Mid-Level) · **Banco LAFISE** 🏦
+*2023 – Present*
+- Building and maintaining software for **Poket**, the bank's mobile POS application.
+- Working across microservices, cloud infrastructure, cross-platform mobile frameworks, and web administrative portals.
+- Grew from entry-level into a mid-level role—this is where I've developed the bulk of my technical foundation and production experience.
 
-[![wakatime](https://wakatime.com/badge/user/4bb0deb4-db0f-4251-8122-35d4ca02dca0.svg)](https://wakatime.com/@4bb0deb4-db0f-4251-8122-35d4ca02dca0)
+### Junior Fullstack Developer (previously Frontend) · **MeltStudio** *(Remote, Colombia)* 🖥️
+*2022 – 2023*
+- Started as a Junior Frontend Developer before transitioning into a Junior Fullstack role.
+- Worked as an external developer for **HeadRace**, a US-based job leads platform.
 
-![Wakatime stats](https://github-readme-stats.vercel.app/api/wakatime/?username=BT_Ramiel&theme=monokai)
+### Freelance Software Developer 🧑‍🎓
+*Pre-2022*
+- Built internal web systems for a local medical laboratory to manage medical exams.
+- Delivered web projects for small businesses across different sectors, including cryptocurrency and advertising.
+- Took my first steps into the industry while completing my Systems Engineering degree at **Universidad Nacional de Ingeniería (UNI)**.
 
-### GitHub stats
+---
 
-![Github stats](https://github-readme-stats.vercel.app/api?username=BT-Ramiel&show_icons=true&theme=monokai&count_private=true)
+## Tech Stack 🧰🔧
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BT-Ramiel&show_icons=true&theme=monokai&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin_(basics)-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+**Frameworks & Platforms**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Databases, Cloud & Tools**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor_(Grok_Build)-000000?style=flat-square&logo=cursor&logoColor=white)
+
+---
+
+## Featured Projects
+
+*Coming soon.*
+
+<!--
+Template — uncomment and duplicate as you add projects:
+
+- **[Project Name](https://github.com/BT-Ramiel/repo-name)** — Short 1-line description of what it does and the problem it solves. `Tech` · `Tech`
+-->
+
+---
+
+## Beyond the Code 🎮🪐🎵
+
+My insterests being anime, indie music, astronomy, history and gaming, I like videogames (a lot) like RTS, open world, and competitive titles. I have great respect for game developers since I consider them to be some of the most creative, stressed out and crazy people on earth.
+
+---
+
+## Stats
+
+### WakaTime
+
+![WakaTime stats](./profile/wakatime.svg)
+
+### GitHub
+
+![GitHub stats](./profile/stats.svg)
+
+![Top Langs](./profile/top-langs.svg)
