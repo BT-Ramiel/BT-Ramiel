@@ -101,6 +101,6 @@ My interests being anime, indie music, astronomy, history and gaming, I like vid
 
 ### GitHub
 
-![GitHub stats](./profile/stats.svg)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=BT-Ramiel&show_icons=true&theme=radical&count_private=true&show=reviews,prs_merged_percentage)
 
-![Top Langs](./profile/top-langs.svg)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=BT-Ramiel&show_icons=true&theme=radical&langs_count=8&layout=compact&hide=html,css)
