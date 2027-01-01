@@ -97,10 +97,10 @@ My interests being anime, indie music, astronomy, history and gaming, I like vid
 
 ### WakaTime
 
-![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime/?username=BT_Ramiel&theme=radical)
+![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime/?username=BT_Ramiel&theme=nightowl)
 
 ### GitHub
 
-![GitHub stats](https://github-stats-extended.vercel.app/api?username=BT-Ramiel&show_icons=true&theme=radical&count_private=true&show=reviews,prs_merged_percentage)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=BT-Ramiel&show_icons=true&theme=nightowl&count_private=true&show=reviews,prs_merged_percentage)
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=BT-Ramiel&show_icons=true&theme=radical&langs_count=8&layout=compact&hide=html,css)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=BT-Ramiel&show_icons=true&theme=nightowl&langs_count=8&layout=compact&hide=html,css)
