@@ -97,7 +97,7 @@ My interests being anime, indie music, astronomy, history and gaming, I like vid
 
 ### WakaTime
 
-![WakaTime stats](./profile/wakatime.svg)
+![WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime/?username=BT_Ramiel&theme=radical)
 
 ### GitHub
 
