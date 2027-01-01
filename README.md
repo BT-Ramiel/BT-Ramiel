@@ -89,7 +89,7 @@ Template — uncomment and duplicate as you add projects:
 
 ## Beyond the Code 🎮🪐🎵
 
-My insterests being anime, indie music, astronomy, history and gaming, I like videogames (a lot) like RTS, open world, and competitive titles. I have great respect for game developers since I consider them to be some of the most creative, stressed out and mentally broken people on earth.
+My insterests being anime, indie music, astronomy, history and gaming, I like videogames (a lot) like RTS, open world, and competitive titles. I have great respect for game developers since I consider them to be some of the most smart, talented and mentally broken people on earth.
 
 ---
 
